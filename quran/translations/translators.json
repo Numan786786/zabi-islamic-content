@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "module": "translators",
+  "version": 1,
+  "generated_at": "2026-12-18T02:14:05Z",
+  "source": "legacy-app:assets/quran/translators.json",
+  "items": [
+    {
+      "full_name": "Ahmed Ali",
+      "short_name": "Ahmed Ali *",
+      "language": "English",
+      "language_code": "en",
+      "title": "Ahmed Ali",
+      "id": "translator_000001",
+      "is_published": true,
+      "sort_order": 1,
+      "updated_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "full_name": "জহুরুল হক",
+      "short_name": "Hoque",
+      "language": "Bengali",
+      "language_code": "bn",
+      "title": "জহুরুল হক",
+      "id": "translator_000002",
+      "is_published": true,
+      "sort_order": 2,
+      "updated_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "full_name": "Bornez",
+      "short_name": "Bornez",
+      "language": "Spanish",
+      "language_code": "sp",
+      "title": "Bornez",
+      "id": "translator_000003",
+      "is_published": true,
+      "sort_order": 3,
+      "updated_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "full_name": "تفسير الجلالين",
+      "short_name": "تفسير الجلالين",
+      "language": "Arabic",
+      "language_code": "ar",
+      "title": "تفسير الجلالين",
+      "id": "translator_000004",
+      "is_published": true,
+      "sort_order": 4,
+      "updated_at": "2026-12-18T00:00:00Z"
+    }
+  ]
+}

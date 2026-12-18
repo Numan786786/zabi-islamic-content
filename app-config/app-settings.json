@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "module": "app_config",
+  "version": 1,
+  "generated_at": "2026-12-18T02:14:05Z",
+  "source": "legacy-seeder:SettingsSeeder.php+config/settings.php+LandingSettingSeeder.php",
+  "items": [
+    {
+      "title": "App settings",
+      "app_name": "Zabi",
+      "welcome_text": "Your complete Islamic companion app. Bringing the beauty of Islam to your fingertips with modern technology.",
+      "logo_url": "assets/img/logo.svg",
+      "banner_url": "assets/img/banner.png",
+      "default_language": "en",
+      "announcement": "",
+      "donation_url": "",
+      "feature_flags": "{\"show_donation_banner\": \"1\", \"show_donation_icon\": \"1\"}",
+      "id": "app_config_000001",
+      "is_published": true,
+      "sort_order": 1,
+      "updated_at": "2026-12-18T00:00:00Z"
+    }
+  ]
+}

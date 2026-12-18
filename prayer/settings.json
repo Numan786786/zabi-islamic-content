@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "module": "prayer_settings",
+  "version": 1,
+  "generated_at": "2026-12-18T02:14:05Z",
+  "source": "config:default (legacy PrayerTimesTableSeeder not extracted)",
+  "items": [
+    {
+      "title": "Default prayer settings",
+      "calculation_method": "muslim_world_league",
+      "asr_method": "hanafi",
+      "hijri_adjustment": 0,
+      "default_latitude": null,
+      "default_longitude": null,
+      "default_city": "",
+      "fajr_angle": 18.0,
+      "isha_angle": 17.0,
+      "ramadan_note": "",
+      "id": "prayer_settings_000001",
+      "is_published": true,
+      "sort_order": 1,
+      "updated_at": "2026-12-18T00:00:00Z"
+    }
+  ]
+}

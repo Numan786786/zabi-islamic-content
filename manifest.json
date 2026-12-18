@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "content_version": 1,
+  "published_at": "2026-12-18T02:14:05Z",
+  "minimum_app_version": "1.0.0",
+  "modules": {
+    "dua": {
+      "version": 1,
+      "path": "dua/dua.json",
+      "sha256": "6e73091362f37244fb1786219246d51ea7cacae89fc31a23a571a81501f2abc3",
+      "size_bytes": 17364,
+      "count": 21
+    },
+    "dhikr": {
+      "version": 1,
+      "path": "dhikr/dhikr.json",
+      "sha256": "34588b55f0fdcc17b473b10e3d2059929e1ca0203e74fcaad8a8b68c6996dc51",
+      "size_bytes": 3893,
+      "count": 6
+    },
+    "asma": {
+      "version": 1,
+      "path": "asma-ul-husna/names.json",
+      "sha256": "bcadacf0772db845574c81982f82c2aedc6cf42c3ea91e88892347c13e9ffef8",
+      "size_bytes": 78709,
+      "count": 99
+    },
+    "hadith": {
+      "version": 1,
+      "path": "hadith/hadith.json",
+      "sha256": "5a26e3f85fe63ca6250cfc1d3aa14302ef163b7c74fcbb2af64585c3077eac0a",
+      "size_bytes": 167,
+      "count": 0
+    },
+    "haram": {
+      "version": 1,
+      "path": "haram-codes/codes.json",
+      "sha256": "d7a17c9dc2468844cced06420fb699014032a92a6c1598acd54beaed438b35ee",
+      "size_bytes": 47050,
+      "count": 73
+    },
+    "wallpapers": {
+      "version": 1,
+      "path": "wallpapers/wallpapers.json",
+      "sha256": "5a8a19612a3c355372853c58cfb6262b7df96e8383fe5117c1d9646e3b91b49f",
+      "size_bytes": 8363,
+      "count": 16
+    },
+    "names": {
+      "version": 1,
+      "path": "islamic-names/names.json",
+      "sha256": "a99cecda7b2036de56231ca3cbea0b73cdccb53b5f6ff0b72c25e12ebce96004",
+      "size_bytes": 166,
+      "count": 0
+    },
+    "reciters": {
+      "version": 1,
+      "path": "reciters/reciters.json",
+      "sha256": "0898a10bb7cf0208eca4b3a6d2497dddfc925cbbe5130c0a34819eba2f56f8e5",
+      "size_bytes": 754,
+      "count": 2
+    },
+    "surah_audio": {
+      "version": 1,
+      "path": "reciters/audio-index.json",
+      "sha256": "8cfa4411599431cabb4ca31ca95833f0855a508787cf3b3d0ecc7751a52d5783",
+      "size_bytes": 172,
+      "count": 0
+    },
+    "blog": {
+      "version": 1,
+      "path": "blog/articles.json",
+      "sha256": "cd2015c0d3945c262984c4266e52144f636c7b18f6543ae411a93dd4579bff01",
+      "size_bytes": 165,
+      "count": 0
+    },
+    "kids_alphabet": {
+      "version": 1,
+      "path": "kids/alphabet.json",
+      "sha256": "381cfee6bff38f524d89eb45bbe7bd44a1da582a7e83b520bdebbe12353fb336",
+      "size_bytes": 8839,
+      "count": 28
+    },
+    "categories": {
+      "version": 1,
+      "path": "categories/categories.json",
+      "sha256": "b5c25085e2bebbed70f424ac055c646db288754aaa6aac1f9e09afdcbbbd158f",
+      "size_bytes": 4205,
+      "count": 15
+    },
+    "prayer_settings": {
+      "version": 1,
+      "path": "prayer/settings.json",
+      "sha256": "82c7cd9e98c46eb6cccd6a005a6c29df9363e51dd0a191997cdc6ce954276f8c",
+      "size_bytes": 674,
+      "count": 1
+    },
+    "app_config": {
+      "version": 1,
+      "path": "app-config/app-settings.json",
+      "sha256": "39dcff7b272d7672db81609637a810aae9ec4a871d2a4e20d18133673a85ef54",
+      "size_bytes": 812,
+      "count": 1
+    },
+    "media": {
+      "version": 1,
+      "path": "media/media-index.json",
+      "sha256": "6d3590b505666dc2b68e7cb66a314b5c8d13188b9b345ef8f861cb3a0b97804d",
+      "size_bytes": 166,
+      "count": 0
+    },
+    "quran_chapters": {
+      "version": 1,
+      "path": "quran/chapters.json",
+      "sha256": "a0411d4d90a1f0cdf91d36e646331a3a8f056716661a766433a29d095e9cddf7",
+      "size_bytes": 46059,
+      "count": 114
+    },
+    "quran_juz": {
+      "version": 1,
+      "path": "quran/juz.json",
+      "sha256": "718d7bb48d4af19f7eee108200697f6ed047b93272f5b858ebcd214b8bed6270",
+      "size_bytes": 40375,
+      "count": 30
+    },
+    "translators": {
+      "version": 1,
+      "path": "quran/translations/translators.json",
+      "sha256": "cfd5fa33e79376b4fccaa9255d303e515303b608a180e6ec957ae8a58f8feec4",
+      "size_bytes": 1422,
+      "count": 4
+    }
+  }
+}

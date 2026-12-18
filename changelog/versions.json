@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "module": "changelog",
+  "version": 1,
+  "generated_at": "2026-12-18T02:14:05Z",
+  "source": "generated:extract_seed.py",
+  "items": [
+    {
+      "title": "Content version 1",
+      "version": 1,
+      "description": "Initial extraction of real legacy seeder/app data into module JSON. Hadith, Islamic names, blog, surah audio and media start empty (no verified source data).",
+      "published_at": "2026-12-18T02:14:05Z",
+      "id": "changelog_000001",
+      "is_published": true,
+      "sort_order": 1,
+      "updated_at": "2026-12-18T00:00:00Z"
+    }
+  ]
+}

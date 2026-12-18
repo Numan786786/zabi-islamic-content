@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "module": "reciters",
+  "version": 1,
+  "generated_at": "2026-12-18T02:14:05Z",
+  "source": "legacy-seeder:ReciterSeeder.php",
+  "items": [
+    {
+      "name": "Abdul Rahman Al-Sudais",
+      "name_arabic": "",
+      "biography": "",
+      "image_url": "",
+      "language": "",
+      "country": "",
+      "id": "reciter_000001",
+      "is_published": true,
+      "sort_order": 1,
+      "updated_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "name": "Mishary Rashid Alafasy",
+      "name_arabic": "",
+      "biography": "",
+      "image_url": "",
+      "language": "",
+      "country": "",
+      "id": "reciter_000002",
+      "is_published": true,
+      "sort_order": 2,
+      "updated_at": "2026-12-18T00:00:00Z"
+    }
+  ]
+}
